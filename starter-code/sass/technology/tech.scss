@@ -1,0 +1,299 @@
+// *************************************//
+// Variables
+// *************************************//
+
+// Colors
+$color-white: #fff;
+$inactive-tab-border: #ffffffb7;
+$navigation-background-blur: rgba(255, 255, 255, 0.151);
+$color-black: #0b0d17;
+$color-heading-primary-sub: #d0d6f9;
+$color-header-line: #97979775;
+
+// Font
+$font-family-one: "Barlow Condensed", sans-serif;
+$font-family-two: "Bellefair", serif;
+
+// *************************************//
+// Base
+// *************************************//
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scrollbar-width: none;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(11, 13, 23, 0.4), rgba(11, 13, 23, 0.4)),
+    url("../../assets/technology/background-technology-desktop.jpg");
+  padding: 0 0 10rem 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: $color-white;
+}
+
+p,
+a,
+li {
+  font-size: 1.8rem;
+}
+
+a {
+  color: $color-white;
+  text-decoration: none;
+}
+
+.container {
+  margin: auto;
+  max-width: 118rem;
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.text-content,
+.image-wrapper {
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.section {
+  opacity: 0;
+  transform: translateX(8rem);
+  transition: all 1s ease-in-out;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+// *************************************//
+// HEADER
+// *************************************//
+.header {
+  display: flex;
+  margin: auto 0 auto auto;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 5rem;
+  padding-inline: 6rem 0;
+  font-family: $font-family-one;
+
+  &__line {
+    width: 100%;
+    height: 1px;
+    margin-inline-start: 6rem;
+    background-color: $color-header-line;
+    z-index: -999;
+  }
+
+  .navigation__open-btn {
+    display: none;
+  }
+
+  .navigation__btn {
+    .navigation__open-btn {
+      display: none;
+    }
+  }
+
+  .navigation {
+    -webkit-backdrop-filter: blur(8rem);
+    backdrop-filter: blur(8rem);
+    width: 57%;
+    max-width: 70%;
+    padding-inline: 6.4rem 6;
+    background-color: $navigation-background-blur;
+
+    &__btn {
+      .navigation__open-btn {
+        display: none;
+      }
+
+      .navigation__close-btn {
+        display: none;
+      }
+    }
+
+    ul {
+      margin-inline: 10rem;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      gap: 4.8rem;
+      list-style: none;
+
+      .navigation__list {
+        padding-block: 4rem;
+        display: flex;
+        gap: 0.6rem;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+
+        position: relative;
+
+        &::after {
+          content: "";
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          width: 0;
+          height: 2.5px;
+          background: $inactive-tab-border;
+          transform: translateX(-50%);
+          transition: all 0.4s ease;
+        }
+
+        &:hover::after {
+          width: 100%;
+        }
+
+        .tab-number {
+          font-weight: 600;
+          letter-spacing: 2px;
+          color: $color-white;
+        }
+      }
+
+      .active-tab::after {
+        width: 100%;
+        background-color: $color-white;
+      }
+    }
+  }
+}
+
+// *************************************//
+// SECTION DESTINATION
+// *************************************//
+.section-technology {
+  padding-inline: 5rem;
+
+  .tech {
+    .heading-secondary {
+      font-size: 2.4rem;
+      display: flex;
+      gap: 1.2rem;
+      font-family: $font-family-one;
+      text-transform: uppercase;
+      letter-spacing: 0.3rem;
+
+      .heading-number {
+        opacity: 35%;
+      }
+
+      .heading-main {
+        font-weight: 400;
+      }
+    }
+
+    .tech-content {
+      display: flex;
+      justify-content: space-between;
+      margin-block-start: 10rem;
+      margin-inline: auto;
+      align-items: center;
+
+      .text-intersector-wrapper {
+        display: flex;
+        justify-content: space-between;
+        // margin-block-start: 10rem;
+        margin-inline: auto;
+        align-items: center;
+        gap: 3rem;
+
+        .intersector-wrapper {
+          display: flex;
+          gap: 5rem;
+          flex-direction: column;
+
+          .intersector {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: $color-white;
+            font-size: 3.2rem;
+            // padding: 3rem;
+            width: 7rem;
+            height: 7rem;
+            border-radius: 50rem;
+            border: 1px solid;
+            border-color: $color-header-line;
+            background-color: inherit;
+            font-family: $font-family-two;
+            cursor: pointer;
+            transition: all 0.3s;
+
+            &:hover {
+              border-color: $color-white;
+            }
+          }
+
+          .active-intersector {
+            background-color: $color-white;
+            color: $color-black;
+          }
+        }
+
+        .text-wrapper {
+          display: flex;
+          gap: 2rem;
+          max-width: 50rem;
+
+          flex-direction: column;
+
+          .heading-tertiary {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.4;
+            text-transform: uppercase;
+
+            &__constant {
+              color: $color-header-line;
+              font-weight: 500;
+              font-size: 3.2rem;
+            }
+
+            & .heading-tertiary__sub {
+              font-size: 4.8rem;
+              font-weight: 400;
+              letter-spacing: 0.2rem;
+            }
+          }
+        }
+
+        .description {
+          line-height: 1.4;
+          letter-spacing: 0.3rem;
+          color: $color-heading-primary-sub;
+          font-family: $font-family-one;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+  name="description"
+  content="Meet the space tourism crew, including Commander Douglas Hurley, Pilot Victor Glover and other experienced space explorers."
+/>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bellefair&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./sass/crew/crew.css" />
+    <link rel="stylesheet" href="./sass/crew/_queries.css" />
+    <title>Frontend Mentor | Space tourism website</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo">
+        <a href="./index.html">
+          <img
+            src="assets/shared/logo.svg"
+            alt="Space tourism site logo"
+            class="logo"
+          />
+        </a>
+      </div>
+
+      <div class="header__line"></div>
+
+      <div class="open-navigation__btn">
+        <img
+          src="./assets/shared/icon-hamburger.svg"
+          alt="mobile navigation open icon"
+          class="navigation__open-btn"
+        />
+      </div>
+
+      <nav class="navigation">
+        <div class="navigation__btn">
+          <img
+            src="./assets/shared/icon-close.svg"
+            alt="mobile navigation close icon"
+            class="navigation__close-btn"
+          />
+        </div>
+        <ul>
+          <li>
+            <a href="./index.html" class="navigation__list">
+              <span class="tab-number">00</span
+              ><span class="tab-name">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="destination.html" class="navigation__list">
+              <span class="tab-number">01</span
+              ><span class="tab-name">Destination</span>
+            </a>
+          </li>
+          <li>
+            <a href="crew.html" class="navigation__list active-tab">
+              <span class="tab-number">02</span
+              ><span class="tab-name">Crew</span>
+            </a>
+          </li>
+          <li>
+            <a href="technology.html" class="navigation__list">
+              <span class="tab-number">03</span
+              ><span class="tab-name">Technology</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section section-crew">
+        <div class="crew container">
+          <h2 class="heading-secondary">
+            <strong class="heading-number">02</strong>
+            <span class="heading-main">Meet Your Crew</span>
+          </h2>
+
+          <div class="authors-bio-wrapper">
+              <div class="authors-text-wrapper">
+                  <div class="authors-text-box">
+                    <div class="authors-name">
+                        <h3 class="heading-tertiary">
+                          <strong class="heading-sub">Commander</strong>
+                          <span class="heading-main" id="heading-main">Douglas Hurley</span>
+                        </h3>
+
+                    </div>
+                    <p class="bio">Douglas Gerald Hurley is an American engineer, former Marine Corps pilot and former NASA astronaut. He launched into space for the third time as commander of Crew Dragon Demo-2.
+                    </p>
+                  </div>
+
+                  <div class="intersector-wrapper">
+                    <div class="intersector intersector1 active-intersector"></div>
+                    <div class="intersector intersector2"></div>
+                    <div class="intersector intersector3"></div>
+                    <div class="intersector intersector4"></div>
+                  </div>
+              </div>
+
+            <div class="crew-image-wrapper">
+              <img
+              src="./assets/crew/image-douglas-hurley.png"
+              alt=" Douglas Hurley"
+              class="author"
+              />
+            </div>
+           </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/crew.js"></script>    
+  </body>
+</html>
